@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FFF3F5F9</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_2">#FFFFFFFF</color>
+    <color name="text_primary">#FF111827</color>
+    <color name="text_secondary">#FF5B6472</color>
+    <color name="text_tertiary">#FF8A93A2</color>
+    <color name="accent">#FF2563EB</color>
+    <color name="accent_2">#FF7C3AED</color>
+    <color name="accent_ink">#FF1D4ED8</color>
+    <color name="accent_soft">#FFE8EFFF</color>
+    <color name="on_accent">#FFFFFFFF</color>
+    <color name="divider">#FFE2E7EF</color>
+    <color name="ripple">#1F2563EB</color>
+    <color name="ripple_on_accent">#33FFFFFF</color>
+    <color name="slider_bg">#FFDCE2EC</color>
+    <color name="placeholder_bg">#FFE7ECF4</color>
+    <color name="placeholder_text">#FF697386</color>
+    <color name="label_bg">#B30B0D12</color>
+    <color name="label_text">#FFFFFFFF</color>
+    <color name="loading_bg">#D90B0D12</color>
+    <color name="loading_text">#FFFFFFFF</color>
+    <color name="handle_fill">#FFFFFFFF</color>
+    <color name="handle_icon">#FF111827</color>
+    <color name="divider_line">#FFFFFFFF</color>
+    <color name="divider_shadow">#4D000000</color>
+    <color name="export_bg">#FF0B0D12</color>
+    <color name="ic_launcher_background">#FF2563EB</color>
+    <color name="stroke_soft">#FFE6EBF2</color>
+</resources>
