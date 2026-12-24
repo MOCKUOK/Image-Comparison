@@ -12,7 +12,7 @@
 - 深色模式、横竖屏不丢状态
 
 ## 安装
-下载下方 `ImageComparisonSlider131.apk` 直接安装。
+下载仓库 `ImageComparisonSlider131.apk` 直接安装。
 
 ## 源码
 仓库源码不含签名密钥；自建 release 版请在根目录放本地 `keystore.properties` 指向自己的密钥库，无此文件可直接编 debug 版。
