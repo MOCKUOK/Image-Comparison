@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">对比滑块</string>
+    <string name="header_title">对比滑块</string>
+    <string name="header_subtitle">拖动分割线 · 双指缩放看细节</string>
+    <string name="orientation_horizontal">左右</string>
+    <string name="orientation_vertical">上下</string>
+    <string name="orientation_cd">切换对比方向，当前为%1$s对比</string>
+
+    <string name="empty_title">把两张图放在一起看</string>
+    <string name="empty_desc">选两张相似的照片，拖动分割线找不同；\n双指缩放看细节，双击快速复位。</string>
+    <string name="empty_pick">选择两张图片</string>
+    <string name="empty_hint">也可以分别选择左图和右图</string>
+
+    <string name="action_pick">换图</string>
+    <string name="action_pick_left">换左图</string>
+    <string name="action_pick_both">一次选两张</string>
+    <string name="action_add_left">选左图</string>
+    <string name="action_pick_right">换右图</string>
+    <string name="action_pick_top">换上图</string>
+    <string name="action_pick_bottom">换下图</string>
+    <string name="action_add_right">选右图</string>
+    <string name="action_mode_slider">滑块</string>
+    <string name="action_mode_hold">切换</string>
+    <string name="hold_compare">对比</string>
+    <string name="toast_hold_hint">按住右下角「对比」看右图，松开回到左图</string>
+    <string name="action_reset">复位</string>
+    <string name="action_save">保存</string>
+
+    <string name="loading">正在载入图片…</string>
+    <string name="placeholder_a">点击选择 A 图</string>
+    <string name="placeholder_b">点击选择 B 图</string>
+    <string name="badge_a">A</string>
+    <string name="badge_b">B</string>
+    <string name="badge_a_hint">A · 左图</string>
+    <string name="badge_b_hint">B · 右图</string>
+    <string name="badge_a_hint_vertical">A · 上图</string>
+    <string name="badge_b_hint_vertical">B · 下图</string>
+    <string name="slider_cd">图片对比区域。拖动分割线对比两张图片，双指缩放，双击复位。</string>
+
+    <string name="toast_choose_second">已载入 A 图，再选一张作为 B 图</string>
+    <string name="toast_need_both">需要先选好两张图片才能保存</string>
+    <string name="toast_saving">正在生成对比图…</string>
+    <string name="toast_saved">已保存到相册（Pictures/ImageSlider）</string>
+    <string name="toast_save_failed">保存失败，请重试</string>
+    <string name="toast_storage_denied">未获得存储权限，无法保存到相册</string>
+    <string name="toast_picker_unavailable">没有找到可用的图片选择器</string>
+    <string name="toast_load_failed">图片载入失败，请换一张试试</string>
+    <string name="toast_load_oom">图片太大，内存不足，换一张小一点的吧</string>
+</resources>
